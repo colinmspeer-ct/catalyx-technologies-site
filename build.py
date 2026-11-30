@@ -123,7 +123,7 @@ PAGES = [
         "path": "/",
         "nav": "",
         "title": "Catalyx Technologies | Photocatalytic Oxidation (PCO) for Air and Water",
-        "description": "Catalyx Technologies developed and commercialized PCO+UV air purification (FRESH+™) and is now applying photocatalytic oxidation to water treatment.",
+        "description": "Catalyx Technologies commercialized PCO+UV air purification (FRESH+™) and is now researching photocatalytic oxidation for chemical-free biofilm control in industrial cooling water.",
     },
     {
         "file": "technology.html",
@@ -147,8 +147,8 @@ PAGES = [
         "out": "water-research/index.html",
         "path": "/water-research/",
         "nav": "water",
-        "title": "Photocatalytic Water Treatment R&D | Catalyx Technologies",
-        "description": "Catalyx Technologies is researching photocatalytic oxidation for water treatment and intends to pursue SBIR Phase I funding. This is R&D, not a product, and no performance is claimed.",
+        "title": "Cooling-Water Biofilm Control R&D | Catalyx Technologies",
+        "description": "Catalyx Technologies is researching photocatalytic oxidation for chemical-free biofilm control in cooling towers and heat exchangers and intends to pursue SBIR Phase I funding. R&D, not a product; no performance is claimed.",
     },
     {
         "file": "about.html",

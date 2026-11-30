@@ -19,7 +19,7 @@ EXPECTED = {
     "index.html": {
         "title": "Catalyx Technologies | Photocatalytic Oxidation (PCO) for Air and Water",
         "canonical": f"{ORIGIN}/",
-        "h1": "Photocatalytic oxidation for air, and next, water.",
+        "h1": "Photocatalytic oxidation for air, and next, industrial cooling water.",
     },
     "technology/index.html": {
         "title": "Photocatalytic Oxidation (PCO+UV) Technology | Catalyx Technologies",
@@ -32,9 +32,9 @@ EXPECTED = {
         "h1": "FRESH+™ PCO+UV air purification systems",
     },
     "water-research/index.html": {
-        "title": "Photocatalytic Water Treatment R&D | Catalyx Technologies",
+        "title": "Cooling-Water Biofilm Control R&D | Catalyx Technologies",
         "canonical": f"{ORIGIN}/water-research/",
-        "h1": "Photocatalytic oxidation for water treatment",
+        "h1": "Chemical-free biofilm control for industrial cooling water",
     },
     "about/index.html": {
         "title": "About Catalyx Technologies LLC | PCO Engineering",
